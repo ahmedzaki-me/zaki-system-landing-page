@@ -1,0 +1,10 @@
+export { About } from "./Sections/about";
+export { Faq } from "./Sections/faq";
+export { FinalCta } from "./Sections/final-cta";
+export { Footer } from "./Sections/footer";
+export { Hero } from "./Sections/hero/hero";
+export { HowItWorks } from "./Sections/how-it-works";
+export { LandingPage } from "./landing-page";
+export { Navbar } from "./Sections/header/navbar";
+export { Tutorials } from "../../../features/youtube/components/tutorials";
+export { UsagePolicy } from "./Sections/usage-policy";
