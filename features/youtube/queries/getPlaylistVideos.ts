@@ -1,5 +1,3 @@
-// queries/getPlaylistVideos.ts
-
 import type {
   YouTubePlaylistItemsResponse,
   YouTubePlaylistItem,

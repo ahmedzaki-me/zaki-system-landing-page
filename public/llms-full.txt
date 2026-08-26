@@ -1,0 +1,119 @@
+# Zaki System — Full Reference
+
+> Zaki System (زكي سيستم) is a business management platform for stores and commercial businesses. It unifies employee management, roles & permissions, products & inventory, orders, sales analytics, notifications, and an integrated online store in one system. The platform is operated within an Islamic-principles framework for acceptable products, services, and content.
+
+Bilingual site: every path exists under `/en` and `/ar` (locale routing). This file inlines the English copy; the Arabic version at the equivalent `/ar` path provides the equivalent product information translated into Arabic (not a literal mirror of this English text).
+
+---
+
+## What Is Zaki System
+
+Tagline: "Manage your entire business from one place."
+
+Zaki System connects the parts of a business that usually live in separate notebooks, spreadsheets, and chats. A team, catalog, stock, orders, and sales all share one source of truth, and the online store plugs into the same system.
+
+## Features
+
+- **Employee Management** — Manage your team and give every employee their own account.
+- **Roles & Permissions** — Give every employee the right level of access for their role.
+- **Products & Inventory** — Manage products, categories, and stock levels in one place.
+- **Order Management** — Receive orders, organize them, and follow their status easily.
+- **Online Store** — Show products and receive online orders through an integrated store.
+- **Sales & Analytics** — See revenue, growth, and who is selling the most.
+- **Notifications** — Instant notifications about new orders and daily activity (push + Telegram).
+- **Activity Logs** — A clear history of important actions across the business.
+
+## How It Works
+
+1. **Choose your plan** — Pick the plan that fits your team and business size.
+2. **Activate your account on WhatsApp** — Message the support team and get the account activated within minutes.
+3. **Add your business details** — Complete setup with the business's information.
+4. **Manage your business with ease** — Run the business and store from one simple dashboard.
+
+(Summarized on-page as: "From sign up to daily operations.")
+
+## Pricing
+
+Framing: "Simple plans, clear limits." All prices are in EGP, billed monthly.
+
+Plans are differentiated along these dimensions (actual numbers are set dynamically in the live pricing table, not fixed — treat any specific figures as illustrative only):
+- Number of employee accounts included (e.g. tiers around 5 / 15 / 50 employees)
+- Monthly order volume included (e.g. tiers around 500 / 1,500 / 5,000 orders)
+- Images allowed per product (e.g. tiers around 3 / 5 / 10 images)
+- Online store + online orders (feature toggle by plan)
+- Push notifications (feature toggle by plan)
+- Telegram notifications (feature toggle by plan)
+- Activity logs (feature toggle by plan)
+- Support priority level
+
+One plan is visually marked "Recommended." Every plan includes a 2-week free trial with no payment required. The "Get Started" call to action opens WhatsApp with a prefilled message: "Hi, I want to subscribe to the {planName} plan and get the free two weeks."
+
+Plan upgrades are self-service in effect: a business can upgrade whenever it needs higher limits or more features, without creating a new account or store.
+
+## Demo Stores
+
+"Try the demo stores" — the online store is one integrated part of Zaki System. Visitors can browse a live demo (by template) to see how a storefront can look, with a "Visit Store" link per template.
+
+## Customer Stores
+
+"Our Customers" — real businesses running their daily operations on Zaki System, shown as a showcase section.
+
+## Tutorials
+
+Homepage section: "See Zaki System in Action" — a short introduction video, then role-based walkthroughs for the whole team ("Featured tutorial" + "Watch this video" + "View all videos" linking to the full playlist).
+
+Dedicated `/tutorials` page: lists the full set of tutorials — the intro plus role-based walkthroughs for the team.
+
+## FAQ
+
+- **Can I create an online store for my business?** Yes. Depending on the plan, a business can create an online store and receive customer orders directly through it, customizable with available templates and themes.
+- **Do I get a free domain for my online store?** Yes. Every store comes with a free Zaki System domain; a custom domain can also be used and set up with help from Zaki System.
+- **Can you provide a custom domain for me?** Yes, if the business doesn't already own one; cost depends on the domain chosen.
+- **Can I choose how my online store looks?** Yes, from the available templates and themes.
+- **Can I request a custom template for my business?** Yes — available at an additional cost based on requirements and agreed scope, if existing templates don't fit.
+- **Can I manage my employees and their permissions?** Yes — each employee gets their own account and one of the predefined roles/permissions.
+- **Can I receive notifications about new orders?** Yes, via push notifications, and optionally via a connected Telegram account.
+- **Can I upgrade my plan later?** Yes, anytime, without creating a new account or store.
+- **What happens when my subscription expires?** The account enters a grace period; renewing during it continues the service without losing the store or business data.
+- **Can I try Zaki System before paying?** Yes — fully free for 14 days, no payment required, with full access to explore the platform, add products, and manage orders.
+- **Is my store data safe?** Yes — security measures and access controls are designed to protect store data and restrict access to authorized users only.
+- **Can I request features or customizations for my business?** Yes — contact support to discuss requirements; requests are evaluated with cost/detail depending on scope.
+
+## Trust & Safety
+
+Section teaser: "Our Platform, Guided by Islamic Principles" — Zaki System follows Islamic Sharia principles in defining acceptable products, services, and storefront content; every store is expected to offer lawful products and content respecting these standards. Not allowed on the platform:
+- Alcohol and intoxicating substances
+- Gambling and betting products, including dice games
+- Cigarettes, tobacco, and nicotine products
+- Images or depictions of women, regardless of dress or modesty
+- Sexually explicit or inappropriate content
+- Any products, services, or content that violate Islamic Sharia principles
+
+This teaser links to the full Terms of Use page for details.
+
+## Terms of Use (full page content)
+
+Page title: "Terms of Use." Description: "Usage policy for stores and accounts on Zaki System."
+
+1. **A Platform That Respects Islamic Principles** — Zaki System follows the principles and boundaries of Islam when determining the products, services, and content acceptable on the platform. Stores using the system are expected to stay within a disciplined framework that respects these principles in their products, services, and content.
+2. **Acceptable Use** — Zaki System is provided for managing lawful business operations. Accounts must provide accurate information and are responsible for all activity performed through them, including activity by employees or other authorized users.
+3. **Prohibited Products and Content** — Not permitted: alcohol and intoxicating beverages; gambling, betting and related tools; games involving dice; cigarettes, tobacco and nicotine products; images of women regardless of dress or modesty; sexually explicit or inappropriate content; and any products, services, or content conflicting with the principles, boundaries, and values of Islam.
+4. **Store and Account Responsibility** — Store owners are responsible for all activity through their store and account, including actions by employees and authorized users, and must ensure their products, services, and content comply with these Terms.
+5. **Subscriptions and Plan Limits** — Plans are billed monthly in EGP. Plan limits (employees, orders, images per item, and other features) apply as described in the pricing section. On expiry, a store enters a grace period of about 48 hours before suspension. Renewing during the grace period or after suspension restores the service and normal platform access.
+6. **Policy Enforcement** — Zaki System may review stores and accounts for compliance. Violating stores may be restricted or suspended (in whole or by feature). Where possible, the account owner is notified and given a chance to correct the violation.
+7. **Changes to These Terms** — Zaki System may update these Terms over time to reflect platform or policy changes. Continued use after changes take effect constitutes acceptance of the updated Terms.
+8. **Contact** — Questions about these Terms, or disputes over a mistaken restriction, go through Zaki System's available support channels.
+
+## Site & Navigation Notes
+
+- Locale routing is dynamic (`/[locale]/...` — not separate static `/ar` and `/en` folders), but resolves to real `/en` and `/ar` URL paths for both crawlers and users.
+- Standalone routes beyond the homepage: `/terms` (Terms of Use, combines usage policy) and `/tutorials` (currently a placeholder page).
+- Everything else referenced above (How It Works, Pricing, Demo Stores, Customers, FAQ, About, Trust & Safety, Contact) is an anchor section on the homepage, not a separate route.
+- `robots.txt` and `sitemap.xml` are both generated dynamically (via `robots.ts` / `sitemap.ts`) rather than served as static files.
+
+## Footer / Company
+
+- Product links: How it works, Pricing, Demo stores, Customer stores, Tutorials.
+- Company links: About, Usage policy, Terms & conditions, Contact us.
+- Footer tagline: "Zaki System helps you organize employees, products, inventory, orders and sales, with an integrated online store — all from one place."
+- Credit line: "Made With Love By: Ahmed Zaki."

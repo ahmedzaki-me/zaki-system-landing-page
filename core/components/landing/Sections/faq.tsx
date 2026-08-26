@@ -78,7 +78,7 @@ export function Faq() {
     {
       question: t("Is my store data safe?"),
       answer: t(
-        "Yes. Zaki System uses access controls and security measures designed to keep each store's data protected and separate from other stores.",
+        "Yes. Zaki System uses security measures and access controls designed to protect your store data and ensure that only authorized users can access it.",
       ),
     },
     {

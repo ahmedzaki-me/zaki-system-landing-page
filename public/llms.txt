@@ -1,0 +1,37 @@
+# Zaki System
+
+> Zaki System (زكي سيستم) is a business management platform for stores and commercial businesses. It unifies employee management, roles & permissions, products & inventory, orders, sales analytics, notifications, and an integrated online store in one system, operated within an Islamic-principles framework for acceptable products, services, and content.
+
+The site is fully bilingual via locale routing (`/en` and `/ar`), with equivalent product information provided in each language (not machine-mirrored, translated content).
+
+## Product
+- [Homepage](https://zakisystem.ahmedzaki.me/en): overview, features, pricing, demo stores, customers, FAQ, and how it works.
+- [How It Works](https://zakisystem.ahmedzaki.me/en/#how-it-works): four steps — choose a plan, activate the account over WhatsApp, add business details, then run the business and store from one dashboard.
+- [Pricing](https://zakisystem.ahmedzaki.me/en/#pricing): plans billed monthly in EGP. Limits scale by number of employees, monthly orders, and images per product. Optional features include the online store, online orders, push notifications, Telegram notifications, and activity logs. One tier is marked "Recommended," and every plan includes a 2-week free trial. Exact prices/limits are set dynamically and shown live on the page (not fixed values).
+- [Demo Stores](https://zakisystem.ahmedzaki.me/en/#demo-stores): live demo storefronts showing available templates.
+- [Customer Stores](https://zakisystem.ahmedzaki.me/en/#customers): real businesses running their daily operations on Zaki System.
+- [Tutorials](https://zakisystem.ahmedzaki.me/en/tutorials): an intro walkthrough plus role-based tutorials for the team. The homepage separately features one highlighted video, with a link to view the full playlist.
+- [FAQ](https://zakisystem.ahmedzaki.me/en/#faq): the online store, domains, templates, employee/role management, notifications, subscriptions, the free trial, data security, and custom feature/template requests.
+- [About](https://zakisystem.ahmedzaki.me/en/#about): what Zaki System is and the problem it solves.
+
+## Trust & Safety
+- [Terms of Use](https://zakisystem.ahmedzaki.me/en/terms): a single page covering acceptable use, prohibited products/content, store & account responsibility, subscriptions & the grace period, policy enforcement, and changes to the terms.
+- The platform is guided by Islamic principles: not permitted are alcohol/intoxicants, gambling and betting (including dice games), cigarettes/tobacco/nicotine products, images or depictions of women regardless of dress or modesty, sexually explicit or inappropriate content, and anything else conflicting with Islamic Sharia principles.
+- Subscriptions bill monthly in EGP. On expiry, a store enters a grace period of about 48 hours before suspension; renewing during or after that window restores the store with no data loss.
+
+## Contact
+- [Contact](https://zakisystem.ahmedzaki.me/en/#contact): support channels for subscription questions, account-restriction disputes, and custom feature/template requests. Account activation itself happens over WhatsApp.
+
+## العربية (Arabic)
+- [الصفحة الرئيسية](https://zakisystem.ahmedzaki.me/ar)
+- [كيف يعمل](https://zakisystem.ahmedzaki.me/ar/#how-it-works)
+- [الأسعار](https://zakisystem.ahmedzaki.me/ar/#pricing)
+- [المتاجر التجريبية](https://zakisystem.ahmedzaki.me/ar/#demo-stores)
+- [متاجر العملاء](https://zakisystem.ahmedzaki.me/ar/#customers)
+- [الشروحات](https://zakisystem.ahmedzaki.me/ar/tutorials)
+- [الأسئلة الشائعة](https://zakisystem.ahmedzaki.me/ar/#faq)
+- [من نحن](https://zakisystem.ahmedzaki.me/ar/#about)
+- [شروط الاستخدام](https://zakisystem.ahmedzaki.me/ar/terms)
+- [تواصل معنا](https://zakisystem.ahmedzaki.me/ar/#contact)
+
+Made by Ahmed Zaki.
