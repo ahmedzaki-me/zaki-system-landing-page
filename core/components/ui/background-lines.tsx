@@ -93,7 +93,7 @@ const SVG = ({
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       transition={{ duration: 1 }}
-      className="absolute inset-0 w-full h-full"
+      className="absolute inset-0 w-full h-full pointer-events-none"
     >
       {paths.map((path, idx) => (
         <motion.path
@@ -109,8 +109,8 @@ const SVG = ({
             ease: "linear",
             repeat: Infinity,
             repeatType: "loop",
-            delay: Math.floor(Math.random() * 10),
-            repeatDelay: Math.floor(Math.random() * 10 + 2),
+            delay: idx % 10,
+            repeatDelay: (idx % 10) + 2,
           }}
           key={`path-first-${idx}`}
         />
@@ -131,8 +131,8 @@ const SVG = ({
             ease: "linear",
             repeat: Infinity,
             repeatType: "loop",
-            delay: Math.floor(Math.random() * 10),
-            repeatDelay: Math.floor(Math.random() * 10 + 2),
+            delay: idx % 10,
+            repeatDelay: (idx % 10) + 2,
           }}
           key={`path-second-${idx}`}
         />
