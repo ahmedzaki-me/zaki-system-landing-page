@@ -33,8 +33,11 @@ export function HowItWorks() {
   return (
     <section id="how-it-works" className={`bg-muted   ${sectionClassName}`}>
       <SectionShell>
+        <p className="text-sm font-semibold tracking-wide text-primary uppercase sm:-translate-y-2">
+          {t("How it works")}
+        </p>
         <SectionHeader
-          eyebrow={t("How it works")}
+          // eyebrow={t("How it works")}
           title={t("From sign up to daily operations.")}
         />
         <div className="relative mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
