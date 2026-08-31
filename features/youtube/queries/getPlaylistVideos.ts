@@ -36,7 +36,7 @@ export async function getPlaylistVideos(): Promise<YouTubePlaylistItem[]> {
     }
 
     const data: YouTubePlaylistItemsResponse = await response.json();
-    return data.items;
+    return data.items.filter((item) => item.status?.privacyStatus === "public");
   } catch (error) {
     console.error("Failed to fetch YouTube playlist videos:", error);
     return [];
