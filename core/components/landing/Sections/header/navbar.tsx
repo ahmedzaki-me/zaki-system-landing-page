@@ -30,7 +30,6 @@ export function Navbar() {
             height={64}
             className="h-10 w-auto rounded-lg object-contain"
           />
-          {/* {t("Zaki System")} */}
         </Link>
 
         {/* Desktop navigation */}

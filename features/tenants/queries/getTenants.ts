@@ -11,6 +11,7 @@ export const getTenants = unstable_cache(
       .select(
         "id, tenant_name, logo_url, template_key, description, favicon_url, store_url, is_demo, locale",
       )
+      .eq("show_in_site", true)
       .order("locale", { ascending: false });
 
     if (error) {
